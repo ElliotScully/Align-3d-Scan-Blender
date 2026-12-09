@@ -13,7 +13,7 @@ Quick features:
 - Works in world coordinates and on evaluated meshes (modifiers).
 
 ### Quick start (step-by-step)
-1. Get the most up-to-date release zip file from the [releases page](https://github.com/DarkEden-coding/Align-3d-Scan-Blender/releases/latest).
+1. Get the most up-to-date release zip file from the [releases page](https://github.com/ElliotScully/Align-3d-Scan-Blender/releases/latest).
 2. Install the local addon with the following button, select the zip file after that:
 <img width="486" height="123" alt="image" src="https://github.com/user-attachments/assets/13e380ed-29c5-47fa-b9b8-dd4622a2d134" />
 
